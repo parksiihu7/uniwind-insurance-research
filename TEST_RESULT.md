@@ -29,3 +29,5 @@ Checks executed:
 - **37 distinct cited URLs return HTTP 200**
 
 GitHub Actions runs the same command on every push (`.github/workflows/verify.yml`).
+
+First CI run (2026-12-10): **passed** — https://github.com/parksiihu7/uniwind-insurance-research/actions/runs/48574890682 — job `verify` completed in 22s on ubuntu-latest with Python 3.12.

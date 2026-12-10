@@ -10,6 +10,10 @@
 
 https://github.com/parksiihu7/uniwind-insurance-research
 
+**CI run (passed):** https://github.com/parksiihu7/uniwind-insurance-research/actions/runs/48574890682
+
+**Latest commit at submission:** `b1882d2`
+
 ## Summary
 
 UniWind Insurance is a public **pre-launch** project on Machine.fun (ref `rcd2eNOoXPl`, created 2026-12-03). It has shipped a project page, a website, a **simulated** hazard-pricing demo, an example-estimate and waitlist interface, and documentation for a planned product and token. It has **not** shipped insurance: the project states it is not licensed, has no carrier partner, offers no coverage, and cannot accept claims. It has **not** created a token: the Machine.fun page shows "Prelaunch" and "No trades yet" with `token:null`, and the tokenomics page says no token exists and no trading has taken place. Machine.fun is the launch venue and intended token market, not the insurer or a verified endorser.
@@ -31,7 +35,7 @@ Identity caveat: the website and Machine.fun project are linked by near-identica
 
 ## Test result
 
-`python3 tests/verify.py` — see the repository's Actions run and `TEST_RESULT.md`.
+`python3 tests/verify.py` — **40 checks passed, 0 failed** locally, including HTTP 200 for all 37 cited URLs; the same command passed in GitHub Actions (ubuntu-latest, Python 3.12) in 22 seconds. See `TEST_RESULT.md` and the CI run above.
 
 ## What could not be verified
 
