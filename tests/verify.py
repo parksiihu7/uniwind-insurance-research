@@ -108,6 +108,24 @@ def gather_urls(*texts: str) -> list[str]:
     return seen
 
 
+def oembed_ok(url: str) -> bool:
+    """X blocks some automated clients with 403; its public oEmbed endpoint is the
+    accessible verification path for the same post/profile. See C23."""
+    if "x.com/" not in url and "twitter.com/" not in url:
+        return False
+    endpoint = "https://publish.twitter.com/oembed?url=" + url
+    try:
+        req = urllib.request.Request(
+            endpoint,
+            headers={"User-Agent": "Mozilla/5.0 (compatible; research-verifier/1.0)"},
+            method="GET",
+        )
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            return 200 <= resp.status < 300
+    except Exception:  # noqa: BLE001 - fallback only
+        return False
+
+
 def http_ok(url: str, attempts: int = 3) -> tuple[bool, str]:
     headers = {
         "User-Agent": (
@@ -126,6 +144,8 @@ def http_ok(url: str, attempts: int = 3) -> tuple[bool, str]:
                 last = f"HTTP {resp.status}"
         except urllib.error.HTTPError as exc:
             last = f"HTTP {exc.code}"
+            if exc.code == 403 and oembed_ok(url):
+                return True, "HTTP 200 via X oEmbed"
             if exc.code in (403, 429) and attempts > 1:
                 time.sleep(2 * (i + 1))
                 continue
