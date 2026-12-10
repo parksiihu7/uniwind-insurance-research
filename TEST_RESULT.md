@@ -32,4 +32,4 @@ GitHub Actions runs the same command on every push (`.github/workflows/verify.ym
 
 First CI run (2026-12-10): **passed** — https://github.com/parksiihu7/uniwind-insurance-research/actions/runs/48574890682 — job `verify` completed in 22s on ubuntu-latest with Python 3.12.
 
-Latest CI run (commit `215897b`, 2026-12-10): **passed** — https://github.com/parksiihu7/uniwind-insurance-research/actions/runs/48575274854 — job `verify` completed successfully after adding the X oEmbed fallback for clients that receive HTTP 403 from x.com.
+Latest CI run (commit `b6539ab`, 2026-12-10): **passed** — https://github.com/parksiihu7/uniwind-insurance-research/actions/runs/48575412189 — job `verify` completed successfully. The preceding commit `215897b` also passed at https://github.com/parksiihu7/uniwind-insurance-research/actions/runs/48575274854.
