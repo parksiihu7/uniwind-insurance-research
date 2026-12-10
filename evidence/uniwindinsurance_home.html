@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" data-theme="cartoon" data-root="./">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UniWind Insurance · Hazard-based robot insurance (prelaunch)</title>
+<meta name="description" content="Prelaunch hazard-based robot insurance concept. Example estimates only. No coverage is offered yet.">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="preload" href="./fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/source-serif-4-latin-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/ibm-plex-mono-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="./polish.css">
+<script src="./motion.js" defer></script>
+<link rel="stylesheet" href="./theme-cartoon.css"><script src="./theme-cartoon.js"></script>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<script>/* intro gate: runs before first paint so there is no flash of the page (or of the overlay on repeat visits) */
+(function(){var d=document.documentElement;try{if(sessionStorage.getItem('uwIntroSeen')&&!/introdebug/.test(location.search)){d.classList.add('uw-intro-seen');return;}}catch(e){}d.classList.add('uw-intro-lock');})();
+</script>
+<link rel="stylesheet" href="intro.css">
+</head>
+<body>
+<!-- ===== intro markup (Arty, brand-assets/v3/intro) ===== -->
+<div id="uw-intro" role="presentation" aria-hidden="true">
+<svg viewBox="0 0 206 64" fill="none" stroke-linecap="round" stroke-linejoin="round" preserveAspectRatio="xMidYMid meet">
+  <path class="shield" pathLength="1" stroke-width="4" d="M32 4 L54 12 V30 C54 44 44.5 54.5 32 60 C19.5 54.5 10 44 10 30 V12 Z"/>
+  <path class="w1" pathLength="1" stroke="#111418" stroke-width="3.5" d="M4 30 C16 30 22 22 32 22 C40 22 44 27 50 27"/>
+  <path class="w2" pathLength="1" stroke="#1F4E8C" stroke-width="3.5" d="M10 39 C22 39 26 33 36 33 C44 33 50 37 60 36"/>
+  <text class="word" x="74" y="43" stroke="none" font-family="Inter,'Helvetica Neue',Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5" fill="#111418">UniWind</text>
+</svg>
+</div>
+<!-- ===== end intro markup ===== -->
+<div id="uw-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="hdr-inner">
+    <a class="brand" href="./" aria-label="UniWind home"><svg class="logo-svg" role="img" aria-label="UniWind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 64"><g><path d="M32 4 L54 12 V30 C54 44 44.5 54.5 32 60 C19.5 54.5 10 44 10 30 V12 Z" fill="none" stroke="#1F4E8C" stroke-width="4" stroke-linejoin="round"/><path d="M4 30 C16 30 22 22 32 22 C40 22 44 27 50 27" fill="none" stroke="#111418" stroke-width="3.5" stroke-linecap="round"/><path d="M10 39 C22 39 26 33 36 33 C44 33 50 37 60 36" fill="none" stroke="#1F4E8C" stroke-width="3.5" stroke-linecap="round"/></g><text x="74" y="43" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5" fill="#111418">UniWind</text></svg></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu"><span>Menu</span></button>
+    <div class="menu" id="site-menu">
+      <nav aria-label="Primary"><a href="./demo/">Live demo</a><a href="./docs/">Docs</a><a href="./tokenomics/">Tokenomics</a><a href="./roadmap/">Roadmap</a><a href="./faq/">FAQ</a></nav>
+      <div class="actions">
+        <a class="icon-link js-x" href="#" hidden target="_blank" rel="noopener" aria-label="UniWind on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a class="icon-link js-tg" href="#" hidden target="_blank" rel="noopener" aria-label="UniWind on Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a>
+        <a class="btn btn-text btn-sm js-market" href="https://machine.fun/project/rcd2eNOoXPl" target="_blank" rel="noopener"><span>View on machine.fun</span><svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="./demo/#waitlist"><span>Join the waitlist</span></a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 class="reveal">UniWind Insurance is built to protect the robots that power modern life.</h1>
+      <p class="lead reveal" style="--d:120ms">Hazard-based robot insurance, designed around how often a robot works in hazardous zones.</p>
+      <div class="cta-row reveal" style="--d:180ms"><a class="btn btn-primary btn-lg" href="demo/"><span>Watch the hazard demo</span></a></div>
+    </div>
+    <figure class="demo-video hero-video reveal" style="--d:140ms">
+      <div class="video-shell">
+      <video id="demoVideo" poster="assets/video/uniwind-demo-v4-poster.jpg?v=4.5" controls autoplay muted loop playsinline preload="auto" width="1280" height="720">
+        <source src="assets/video/uniwind-demo-v4.webm?v=4.5" type="video/webm">
+        <source src="assets/video/uniwind-demo-v4-720p.mp4?v=4.5" type="video/mp4">
+        <source src="assets/video/uniwind-demo-v4.mp4?v=4.5" type="video/mp4">
+      </video>
+      <button type="button" class="video-mute-toggle is-muted" id="videoMuteBtn" aria-pressed="false" aria-label="Unmute video">
+        <svg class="icon-off" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11 5 L6 9 H3 v6 h3 l5 4 V5 z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 9.5 L20.5 14.5 M20.5 9.5 L16 14.5"/></svg>
+        <svg class="icon-on" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M11 5 L6 9 H3 v6 h3 l5 4 V5 z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 9.5 a4.5 4.5 0 0 1 0 5 M18.5 7 a7.5 7.5 0 0 1 0 10"/></svg>
+        <span class="video-mute-label">Unmute</span>
+      </button>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="problem">
+  <div class="wrap narrow reveal">
+    <h2>Most robots don't know when they've entered a hazard.</h2>
+    <p class="lead">They reach into shelves of breakable goods, handle hazardous drugs, or work against window glass without sensing the danger. That leads to damaged equipment, downtime, and liability claims, and that's hard to price without data on where a robot works.</p>
+  </div>
+</section>
+
+<section class="section alt" id="how">
+  <div class="wrap">
+    <div class="section-head reveal"><h2>Pricing that reflects where your robot actually works.</h2></div>
+    <ol class="steps-grid">
+      <li class="card reveal" style="--d:0ms"><span class="num mono">01</span><h3>Opt in to tracking.</h3><p>With the owner's consent, operational data shows how often a robot enters risky zones.</p></li>
+      <li class="card reveal" style="--d:80ms"><span class="num mono">02</span><h3>Price follows exposure.</h3><p>Robots that often work in hazardous areas carry a higher premium. Robots kept in controlled spaces carry a lower one.</p></li>
+      <li class="card reveal" style="--d:160ms"><span class="num mono">03</span><h3>Lower it at renewal.</h3><p>Logged use of geofencing or onboard hazard sensors can bring the rate down at renewal.</p></li>
+    </ol>
+    <p class="note-line reveal">Rates adjust at renewal, not minute to minute. The one exception: moving a robot to a higher-hazard site class reprices it right away.</p>
+  </div>
+</section>
+
+<section class="section" id="demo-teaser">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2>Watch a robot's projected premium follow its route.</h2>
+      <p class="lead js-demo-lead">A real Unitree G1 walking route, replayed on a simulated site plan. Time spent in hazard zones moves its projected premium at renewal.</p>
+    </div>
+    <div class="teaser-footer reveal">
+      <div class="cta-row"><a class="btn btn-primary" href="demo/"><span>Open the live demo</span></a></div>
+      <ul class="state-key" aria-label="Demo border states">
+        <li><i class="sw sw-clear"></i><span>Clear · green border</span></li>
+        <li><i class="sw sw-caution"></i><span>Approaching · amber border</span></li>
+        <li><i class="sw sw-hazard"></i><span>Hazard zone · orange border</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="coverage">
+  <div class="wrap">
+    <div class="section-head reveal"><h2>What we plan to cover first.</h2></div>
+    <table class="ruled reveal">
+      <thead><tr><th>Coverage</th><th>What it would cover</th></tr></thead>
+      <tbody>
+        <tr><th>Physical Damage</th><td>Accidental damage, fire, or theft of the robot itself.</td></tr>
+        <tr><th>Third-Party Liability</th><td>If your robot injures someone or damages their property.</td></tr>
+      </tbody>
+    </table>
+    <h3 class="sub-h reveal">Coverage we're exploring (not offered)</h3>
+    <table class="ruled reveal">
+      <thead><tr><th>Coverage</th><th>What it would cover</th></tr></thead>
+      <tbody>
+        <tr><th>Product Liability</th><td>claims from defects in robots a company sells.</td></tr>
+        <tr><th>Cyber &amp; Remote Takeover</th><td>if a robot is hacked, hijacked, or its sensor data leaks.</td></tr>
+        <tr><th>Software / Autonomy Error</th><td>losses from a bad model update or AI decision.</td></tr>
+        <tr><th>Downtime</th><td>lost income while a robot is out of service.</td></tr>
+        <tr><th>Recall Expense</th><td>the cost of pulling a defective fleet.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section" id="claims">
+  <div class="wrap two">
+    <div class="reveal"><h2>Planned: claims handled by robotics specialists.</h2><p class="lead">That's our aim once a licensed carrier partner is in place.</p></div>
+    <div class="reveal" style="--d:100ms"><h2>For the people who run robots.</h2><p class="lead">Warehouses, logistics companies, hospitals, manufacturers, and households with robot assistants. Our proposed first segment is warehouse and logistics fleets.</p></div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap narrow reveal">
+    <h2>Get an example estimate.</h2>
+    <p class="lead">Three questions. You'll get an illustrative range, not an offer.</p>
+    <div class="cta-row center"><a class="btn btn-primary btn-lg" href="demo/#estimate"><span>Get an example estimate</span></a></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="ft-inner">
+    <div class="ft-brand"><svg class="logo-svg" role="img" aria-label="UniWind" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 206 64"><g><path d="M32 4 L54 12 V30 C54 44 44.5 54.5 32 60 C19.5 54.5 10 44 10 30 V12 Z" fill="none" stroke="#1F4E8C" stroke-width="4" stroke-linejoin="round"/><path d="M4 30 C16 30 22 22 32 22 C40 22 44 27 50 27" fill="none" stroke="#111418" stroke-width="3.5" stroke-linecap="round"/><path d="M10 39 C22 39 26 33 36 33 C44 33 50 37 60 36" fill="none" stroke="#1F4E8C" stroke-width="3.5" stroke-linecap="round"/></g><text x="74" y="43" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5" fill="#111418">UniWind</text></svg>
+      <div class="ft-links"><a class="icon-link js-x" href="#" hidden target="_blank" rel="noopener" aria-label="UniWind on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a class="icon-link js-tg" href="#" hidden target="_blank" rel="noopener" aria-label="UniWind on Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></a></div>
+    </div>
+    <nav class="ft-col" aria-label="Product"><h2>Product</h2><a href="./#how">How it works</a><a href="./demo/">Live demo</a><a href="./demo/#estimate">Example estimate</a><a href="./#coverage">Coverage</a><a href="./faq/">FAQ</a></nav>
+    <nav class="ft-col" aria-label="Learn"><h2>Learn</h2><a href="./docs/">Docs</a><a href="./tokenomics/">Tokenomics</a><a href="./roadmap/">Roadmap</a><a href="./terms/">Terms</a></nav>
+    <div class="ft-col"><h2>Token</h2>
+      <a class="btn btn-text btn-sm js-market" href="https://machine.fun/project/rcd2eNOoXPl" target="_blank" rel="noopener"><span>View on machine.fun</span><svg class="ext" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></svg></a>
+      <span class="pill js-trade-pill" aria-disabled="true"><i></i>Trading not open yet</span>
+      <p class="ca-todo js-ca-todo">Contract address: coming at launch</p>
+      <button class="ca-chip js-ca" type="button" hidden aria-label="Copy contract address"><svg class="cp" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="ca-label">CA</span><span class="ca-val mono"></span></button>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="./config.js"></script>
+<script src="./md.js"></script>
+<script src="./shell.js"></script>
+<script src="./sim-client.js"></script>
+<script src="./stage.js"></script>
+<script src="./home.js"></script>
+<script src="intro.js"></script>
+</body>
+</html>
