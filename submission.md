@@ -10,9 +10,9 @@
 
 https://github.com/parksiihu7/uniwind-insurance-research
 
-**CI run (passed):** https://github.com/parksiihu7/uniwind-insurance-research/actions/runs/48574890682
+**CI run (passed):** https://github.com/parksiihu7/uniwind-insurance-research/actions/runs/48575274854
 
-**Latest commit at submission:** `b1882d2`
+**Latest tested commit:** `215897b` (the test run above). Documentation-only commits after it do not change the checks.
 
 ## Summary
 
